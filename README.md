@@ -52,7 +52,6 @@ Here are some areas I'm exploring and developing:
 ## 📫 Connect With Me
 
 - **LinkedIn:** [Sebastián Blackburn](https://www.linkedin.com/in/sebastianblackburn/)
-- **Location:** Bucaramanga, Colombia 🇨🇴
 
 ---
 
