@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="./assets/github-banner.png" alt="From Roads to Data, From Data to Solutions" width="100%">
+  <img src="./github-banner.png" alt="From Roads to Data, From Data to Solutions" width="100%">
 </p>
 
 <p align="center">
